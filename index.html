@@ -1,0 +1,456 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071426">
+<title>MediReach Partners | Healthcare Outreach</title>
+<meta name="description" content="Professional healthcare business outreach, contact research and prospect follow-up.">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --navy: #071426;
+  --gold: #e8c779;
+  --white: #f5f6f8;
+  --muted: #c5ceda;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--navy);
+  color: var(--white);
+  line-height: 1.7;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+header {
+  background: #09192d;
+  border-bottom: 1px solid #344054;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav {
+  min-height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  color: var(--gold);
+  font-size: 25px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.email-btn, .main-btn {
+  display: inline-block;
+  background: linear-gradient(135deg,#f3da91,#d7ae52);
+  color: #101b2b;
+  padding: 13px 23px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  padding: 100px 0;
+  background: radial-gradient(ellipse at 85% 20%,#19314c,transparent 50%),#071426;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-size: clamp(42px,7vw,72px);
+  line-height: 1.12;
+  max-width: 850px;
+  margin-bottom: 28px;
+}
+
+.hero h1 span, .section-heading span, .contact h2 span {
+  color: var(--gold);
+}
+
+.hero p {
+  color: var(--muted);
+  font-size: 19px;
+  max-width: 690px;
+  margin-bottom: 35px;
+}
+
+section:not(.hero) {
+  padding: 85px 0;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 45px;
+}
+
+.section-heading h2 {
+  font-size: clamp(30px,5vw,43px);
+  margin-bottom: 15px;
+}
+
+.section-heading p, .about-content p {
+  color: var(--muted);
+}
+
+.about {
+  background: #0b1c32;
+}
+
+.about-content {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+  font-size: 17px;
+}
+
+.services-grid, .process-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+
+.service-card {
+  background: #0d2038;
+  border: 1px solid #344054;
+  padding: 30px 25px;
+  border-radius: 14px;
+  transition: .3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+}
+
+.service-number {
+  color: var(--gold);
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.service-card h3 {
+  margin: 15px 0;
+  font-size: 21px;
+}
+
+.service-card p, .process-card p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.process {
+  background: #0b1c32;
+}
+
+.process-card {
+  text-align: center;
+  padding: 25px 20px;
+}
+
+.process-card h3 {
+  color: var(--gold);
+  margin: 12px 0;
+}
+
+.contact {
+  text-align: center;
+  background: linear-gradient(135deg,#0b1c32,#10233c);
+}
+
+.contact h2 {
+  font-size: clamp(32px,5vw,46px);
+}
+
+.contact p {
+  color: var(--muted);
+  max-width: 650px;
+  margin: 15px auto 30px;
+}
+
+footer {
+  background: #050e1b;
+  border-top: 1px solid #344054;
+  padding: 30px 0;
+  text-align: center;
+}
+
+footer h3 {
+  color: var(--gold);
+}
+
+footer p {
+  color: #9eabba;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+footer a {
+  color: var(--gold);
+  text-decoration: none;
+}
+
+@media(max-width:760px) {
+  .nav {
+    padding: 18px 0;
+    flex-direction: column;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .brand {
+    font-size: 23px;
+  }
+
+  .hero {
+    min-height: 580px;
+    padding: 80px 0;
+  }
+
+  .hero p {
+    font-size: 17px;
+  }
+
+  section:not(.hero) {
+    padding: 65px 0;
+  }
+
+  .services-grid, .process-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+
+    <a href="#home" class="brand">
+      MediReach Partners
+    </a>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#process">How It Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="email-btn"
+       href="mailto:medreachpartners@gmail.com?subject=Business%20Inquiry">
+      Email Us
+    </a>
+
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="container">
+
+    <div class="eyebrow">Healthcare Business Outreach</div>
+
+    <h1>
+      Connecting Healthcare.
+      <span>Creating Opportunities.</span>
+    </h1>
+
+    <p>
+      MediReach Partners supports healthcare service
+      businesses with professional outbound calling,
+      contact research, and organized prospect follow-up.
+    </p>
+
+    <a href="#contact" class="main-btn">Let's Connect</a>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">Who We Are</div>
+      <h2>About <span>MediReach Partners</span></h2>
+    </div>
+
+    <div class="about-content">
+      <p>
+        MediReach Partners is a healthcare business
+        outreach initiative focused on helping
+        healthcare-related companies connect with
+        potential business opportunities.
+        <br><br>
+        Our approach combines professional communication,
+        contact research, outbound calling and organized
+        follow-up to support meaningful business connections.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">What We Do</div>
+      <h2>Our <span>Services</span></h2>
+      <p>Professional outreach support for healthcare businesses.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-number">01 / OUTREACH</div>
+        <h3>Outbound Calling</h3>
+        <p>
+          Professional business outreach calls to introduce
+          services and connect with relevant prospects.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-number">02 / RESEARCH</div>
+        <h3>Contact Research</h3>
+        <p>
+          Research and organization of relevant business
+          contact information to support outreach activities.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-number">03 / FOLLOW-UP</div>
+        <h3>Prospect Follow-Up</h3>
+        <p>
+          Organized follow-up and communication to help
+          maintain professional business conversations.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">Our Approach</div>
+      <h2>How It <span>Works</span></h2>
+    </div>
+
+    <div class="process-grid">
+
+      <div class="process-card">
+        <div class="service-number">STEP 01</div>
+        <h3>Understand</h3>
+        <p>We understand your business needs and outreach objectives.</p>
+      </div>
+
+      <div class="process-card">
+        <div class="service-number">STEP 02</div>
+        <h3>Connect</h3>
+        <p>We conduct relevant contact research and professional outreach.</p>
+      </div>
+
+      <div class="process-card">
+        <div class="service-number">STEP 03</div>
+        <h3>Follow Up</h3>
+        <p>We organize prospect responses and follow-up communication.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+
+    <div class="eyebrow">Let's Build Connections</div>
+
+    <h2>Ready to <span>Connect?</span></h2>
+
+    <p>
+      Have a business inquiry or want to discuss an outreach
+      opportunity? Get in touch with MediReach Partners.
+    </p>
+
+    <a class="main-btn"
+       href="mailto:medreachpartners@gmail.com?subject=Business%20Inquiry">
+      Email MediReach Partners
+    </a>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <h3>MediReach Partners</h3>
+    <p>Connecting Healthcare, Creating Opportunities.</p>
+    <p>
+      <a href="mailto:medreachpartners@gmail.com">
+        medreachpartners@gmail.com
+      </a>
+    </p>
+    <p>© 2026 MediReach Partners. All Rights Reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
